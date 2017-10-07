@@ -1,4 +1,5 @@
 <p align="justify">
+
 Para compilar o código do Portugol Studio, é necessário o JDK 8 instalado.
 O Portugol Studio é uma aplicação Java Swing, desenvolvida utilizando o NetBeans 8.2, que pode ser baixado [aqui](http://netbeans.org).
 Como é utilizado o [Swing GUI Builder](https://netbeans.org/features/java/swing.html) para a construção da interface gráfica do Portugol Studio, é recomendável o uso do NetBeans.
@@ -7,6 +8,7 @@ Como é utilizado o [Swing GUI Builder](https://netbeans.org/features/java/swing
 <br>
 
 <p align="justify">
+
 O Portugol Studio utiliza o [Gradle](https://gradle.org) como sistema de automação de build e gerenciamento de dependências.
 Por isso, para abrir um projeto Gradle, é preciso instalar o plugin *Gradle Support* no NetBeans. O plugin pode ser instalado pelo menu Ferramentas >> Plugins (Tools >> Plugins) do NetBeans.
 </p>
