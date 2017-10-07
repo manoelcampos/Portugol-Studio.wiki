@@ -26,6 +26,7 @@ Para poder executar o Portugol Studio é preciso compilar todos estes sub-projet
 </p>
 
 <p align="justify">
+
 Para executar o Portugol Studio a partir do NetBeans é preciso abrir o sub-projeto `portugol-ide` e executar o arquivo `Lancador.java` no pacote `br.univali.ps.ui`.
 </p>
 
