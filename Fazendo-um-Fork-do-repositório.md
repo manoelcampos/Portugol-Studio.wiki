@@ -53,10 +53,10 @@ Pronto! Você já tem a sua própria versão do código fonte do Portugol Studio
 <br>
 
 <div align="right">
-   <a href="https://github.com/UNIVALI-LITE/Portugol-Studio/wiki/Instalando-Ambiente-de-Desenvolvimento">
+   <a href="Instalando-Ambiente-de-Desenvolvimento">
       <img src="https://i.imgur.com/OG7k1pu.png" align="right">
    </a>
-   <a href="https://github.com/UNIVALI-LITE/Portugol-Studio/wiki/Criando-uma-conta-no-GitHub">
+   <a href="Criando-uma-conta-no-GitHub">
       <img src="https://i.imgur.com/cCsIdh6.png" align="right">
    </a>
 </div>

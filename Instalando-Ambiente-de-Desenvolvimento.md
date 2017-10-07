@@ -32,7 +32,7 @@ Para executar o Portugol Studio a partir do NetBeans é preciso abrir o sub-proj
 <br>
 
 <div align="right">
-   <a href="https://github.com/UNIVALI-LITE/Portugol-Studio/wiki/Fazendo-um-Fork-do-repositório">
+   <a href="Fazendo-um-Fork-do-repositório">
       <img src="https://i.imgur.com/cCsIdh6.png" align="right">
    </a>
 </div>
